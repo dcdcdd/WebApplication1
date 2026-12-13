@@ -1,0 +1,51 @@
+html {
+    font-size: 14px;
+}
+
+body {
+    /* ודא שהתמונה נמצאת בתוך תיקיית wwwroot/images בפרויקט */
+    background-image: url("/images/761317.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#mta-login {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-height: 400px;
+    min-width: 600px;
+    background-color: #FFCC00; /* צהוב מכבי חי */
+    border-radius: 16px;
+    text-align: center;
+    padding: 20px;
+}
+
+.input {
+    background-color: #0055A4;
+    border-radius: 8px;
+    color: white;
+    padding: 5px 10px;
+}
+
+    .input::placeholder {
+        color: #FFCC00;
+        opacity: 1;
+    }
+/* <--- אלו הסוגריים שהיו חסרים! */
+
+#submit { /* <--- הוחלף מנקודה לסולמית כדי להתאים ל-id */
+    border-radius: 8px;
+    background-color: #0055A4;
+    color: #FFD700;
+    font-weight: bold;
+    border: 2px solid #003366;
+    padding: 8px 24px;
+    cursor: pointer;
+}
+
+    #submit:hover {
+        background-color: #003366;
+        color: white;
+    }
