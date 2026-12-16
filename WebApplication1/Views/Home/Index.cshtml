@@ -16,8 +16,31 @@
     <br />
     <label>Submit</label>
     <br />
-    <button id="submit" type="submit">Submit</button>
+    <p id="errorMessage" style="color: red; font-weight: bold;"></p>
+    <br />
+    <button id="submit" type="submit" onclick="return validateLogin()">Submit</button>
     <br />
     <br />
 </div>
 <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+@section Scripts {
+<script>
+    function validateLogin() {
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+            const errorBox = document.getElementById("errorMessage");
+
+    if (email !== "" && password !== "") {
+                errorBox.textContent = " ";
+        alert("joined our server");
+        return true;
+
+    } else {
+        errorBox.textContent = "Email Or Password Was Not Written";
+        return false;
+    }
+    }
+
+</script>
+}
