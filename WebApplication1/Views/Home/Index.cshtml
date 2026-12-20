@@ -1,46 +1,8 @@
 ﻿@{
-    ViewData["Title"] = "Login Page";
+    ViewData["Title"] = "Home Page";
 }
 
-<div id="mta-login">
-    <h1>Login To Maccabi Tel Aviv Fan Page</h1>
-    <label>Enter Your Email</label>
-    <br />
-    <input class="input" id="email" type="email" placeholder="youremail@gmail.com" required />
-    <br />
-    <br />
-    <label>Enter Your Password</label>
-    <br />
-    <input  class="input"id="password" type="password" placeholder="YourPassword123" required/>
-    <br />
-    <br />
-    <label>Submit</label>
-    <br />
-    <p id="errorMessage" style="color: red; font-weight: bold;"></p>
-    <br />
-    <button id="submit" type="submit" onclick="return validateLogin()">Submit</button>
-    <br />
-    <br />
+<div class="text-center mt-5">
+    <h1 class="display-4">Welcome to Maccabi Tel Aviv Fan Page</h1>
+    <p>התעדכנו בחדשות, משחקים ותוצאות הקבוצה.</p>
 </div>
-<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-
-@section Scripts {
-<script>
-    function validateLogin() {
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value.trim();
-            const errorBox = document.getElementById("errorMessage");
-
-    if (email !== "" && password !== "") {
-                errorBox.textContent = " ";
-        alert("joined our server");
-        return true;
-
-    } else {
-        errorBox.textContent = "Email Or Password Was Not Written";
-        return false;
-    }
-    }
-
-</script>
-}
